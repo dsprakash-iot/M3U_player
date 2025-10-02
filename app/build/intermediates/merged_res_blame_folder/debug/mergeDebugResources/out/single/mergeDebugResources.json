@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/drawable_tile_bg_selector.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/drawable/tile_bg_selector.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/drawable_tile_bg.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/drawable/tile_bg.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/drawable_ic_placeholder.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/drawable/ic_placeholder.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/layout_activity_player.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/layout/activity_player.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/drawable_focus_ring_layer.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/drawable/focus_ring_layer.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/layout_item_group.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/layout/item_group.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/drawable_focus_ring_selector.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/drawable/focus_ring_selector.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/drawable_focus_ring_none.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/drawable/focus_ring_none.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/layout_item_channel.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/layout/item_channel.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/drawable_tile_bg_focused.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/drawable/tile_bg_focused.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/layout_item_channel_tile.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/layout/item_channel_tile.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.bareplayer.app-main-38:/layout/activity_main.xml"
+    }
+]

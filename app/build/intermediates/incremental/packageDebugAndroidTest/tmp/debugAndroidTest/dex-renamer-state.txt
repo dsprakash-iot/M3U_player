@@ -1,0 +1,4 @@
+#Fri Sep 26 16:55:10 GST 2025
+base.0=C\:\\Users\\dsp\\Documents\\IPTVBare_TV_Thumbs_NoControls_FocusRing_Glow_FONT20SP\\IPTVBare_TV_Thumbs_NoControls_FocusRing_Glow\\app\\build\\intermediates\\dex\\debugAndroidTest\\mergeProjectDexDebugAndroidTest\\0\\classes.dex
+path.0=0/classes.dex
+renamed.0=classes.dex

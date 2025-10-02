@@ -1,0 +1,32 @@
+R_DEF: Internal format may change without notice
+local
+drawable focus_ring_layer
+drawable focus_ring_none
+drawable focus_ring_selector
+drawable ic_placeholder
+drawable tile_bg
+drawable tile_bg_focused
+drawable tile_bg_selector
+id group
+id groupContainer
+id logo
+id name
+id progress
+id rvAll
+id rvGroupGrid
+id rvGroups
+id status
+id statusText
+id tabAll
+id tabGroups
+id title
+id url
+id videoLayout
+layout activity_main
+layout activity_player
+layout item_channel
+layout item_channel_tile
+layout item_group
+mipmap ic_launcher
+string app_name
+style Theme.IPTVBare

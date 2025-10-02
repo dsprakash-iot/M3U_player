@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.bareplayer.app-mergeDebugResources-35:/layout/activity_player.xml",
+        "source": "com.example.bareplayer.app-main-38:/layout/activity_player.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-mergeDebugResources-35:/layout/item_channel.xml",
+        "source": "com.example.bareplayer.app-main-38:/layout/item_channel.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-mergeDebugResources-35:/layout/item_channel_tile.xml",
+        "source": "com.example.bareplayer.app-main-38:/layout/item_channel_tile.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-mergeDebugResources-35:/layout/item_group.xml",
+        "source": "com.example.bareplayer.app-main-38:/layout/item_group.xml"
+    },
+    {
+        "merged": "com.example.bareplayer.app-mergeDebugResources-35:/layout/activity_main.xml",
+        "source": "com.example.bareplayer.app-main-38:/layout/activity_main.xml"
+    }
+]
